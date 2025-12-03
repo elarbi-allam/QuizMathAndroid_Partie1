@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MathQuiz</string>
+
+    <!-- Boutons -->
+    <string name="btn_addition">+</string>
+    <string name="btn_subtraction">−</string>
+    <string name="btn_multiplication">×</string>
+    <string name="btn_generate">Générer</string>
+
+    <!-- Messages -->
+    <string name="msg_select_operation">Choisissez une opération</string>
+</resources>
